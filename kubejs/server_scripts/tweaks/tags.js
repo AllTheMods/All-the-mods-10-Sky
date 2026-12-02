@@ -329,6 +329,12 @@ ServerEvents.tags("item", (allthemods) => {
   // Herbs and Harvest pepperoni and sausage use c:foods/pork, which no mod fills
   allthemods.add("c:foods/pork", "#c:foods/raw_pork")
 
+  // Packing Tape counts its uses with durability, so Eternal made it single-use
+  allthemods.add("forbidden_arcanus:modifier/eternal_incompatible", [
+    "sophisticatedstorage:packing_tape",
+    "sophisticatedstorage:super_packing_tape"
+  ])
+
   // Allow Excessive Utilities Watering Cans to be used for Inferium Watering Can
   allthemods.add("mysticalagriculture:watering_cans", "excessive_utilities:watering_can")
 })
