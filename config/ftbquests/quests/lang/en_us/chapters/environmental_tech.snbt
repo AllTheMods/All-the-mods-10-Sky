@@ -39,7 +39,7 @@
 	quest.4E6A0D2EEE4078AE.title: "Other Programs"
 	quest.5093FFDE6B28F149.quest_desc: ["The &cLaser Core&r is part of every &dVoid Miner&r."]
 	quest.50FB38FFD0829262.quest_desc: [
-		"Upgrade to a &dXerothium&r &dVoid Miner&r. The CCU is crafted from the previous tier's CCU, and the &dXerothium Structure Frames&r from the previous tier's frames, using a &dXerothium Interconnect&r from the &eAssembler&r. It also needs an &dUnobtainium-Vibranium Alloy Block&r."
+		"Upgrade to a &dXerothium&r &dVoid Miner&r. The CCU is crafted from the previous tier's CCU, and the &dXerothium Structure Frames&r from the previous tier's frames, using a &dXerothium Interconnect&r from the &eAssembler&r. It also needs a &5Block of Unobtainium&r."
 		""
 		"Higher tiers mine faster and can find rarer drops."
 	]
@@ -101,7 +101,7 @@
 		"Put a lens in the &bLaser Lens Holder&r to make the drops that match it far more common. JEI shows which lens boosts which drop."
 	]
 	quest.C684B54142784EB2.quest_desc: [
-		"Upgrade to a &9Nanorite&r &dVoid Miner&r. The CCU is crafted from the previous tier's CCU, and the &9Nanorite Structure Frames&r from the previous tier's frames, using a &9Nanorite Interconnect&r from the &eAssembler&r. It also needs a &bVibranium-Allthemodium Alloy Block&r."
+		"Upgrade to a &9Nanorite&r &dVoid Miner&r. The CCU is crafted from the previous tier's CCU, and the &9Nanorite Structure Frames&r from the previous tier's frames, using a &9Nanorite Interconnect&r from the &eAssembler&r. It also needs a &5Block of Unobtainium&r."
 		""
 		"Higher tiers mine faster and can find rarer drops."
 	]

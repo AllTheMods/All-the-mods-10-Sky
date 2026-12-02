@@ -11,8 +11,8 @@ ServerEvents.recipes((allthemods) => {
     { tier: "pladium", metal: "allthemodium:vibranium_block" },
     { tier: "ionite", metal: "allthemodium:unobtainium_block" },
     { tier: "aethium", metal: "allthemodium:unobtainium_block" },
-    { tier: "nanorite", metal: "allthemodium:vibranium_allthemodium_alloy_block" },
-    { tier: "xerothium", metal: "allthemodium:unobtainium_vibranium_alloy_block" }
+    { tier: "nanorite", metal: "allthemodium:unobtainium_block" },
+    { tier: "xerothium", metal: "allthemodium:unobtainium_block" }
   ]
 
   ccuTiers.forEach((entry, index) => {
