@@ -96,6 +96,6 @@
     "securitycraft:deepslate_redstone_mine"
   ],
   "recipe_viewer_hiding": true,
-  "loot_unification": false,
+  "loot_unification": true,
   "ignored_loot_tables": []
 }
