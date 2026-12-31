@@ -57,11 +57,13 @@ ServerEvents.recipes((allthemods) => {
   allthemods.remove({ id: /^utilitarian:utility\/redying\/.*_candle$/ })
 
   allthemods.remove({ id: "minecraft:netherite_upgrade_smithing_template" })
-  allthemods.shaped(Item.of("minecraft:netherite_upgrade_smithing_template"), ["DTD", "DND", "DDD"], {
-    D: "#c:gems/diamond",
-    N: "#c:ingots/netherite",
-    T: "apotheosis:diamond_upgrade_smithing_template"
-  })
+  allthemods
+    .shaped(Item.of("minecraft:netherite_upgrade_smithing_template"), ["DTD", "DND", "DDD"], {
+      D: "#c:gems/diamond",
+      N: "#c:ingots/netherite",
+      T: "apotheosis:diamond_upgrade_smithing_template"
+    })
+    .id("allthemods:netherite_upgrade_smithing_template_craft")
 
   allthemods.remove("bibliocraft:tape_reel")
   allthemods.shaped(Item.of("bibliocraft:tape_reel"), ["SSS", "NYN", "SSS"], {
